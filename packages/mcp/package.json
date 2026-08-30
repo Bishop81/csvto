@@ -1,8 +1,8 @@
 {
   "name": "csvto-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for local CSV, JSON and Excel conversion. Converts files on your own machine and never uploads them, and returns summaries instead of pulling whole files into the model's context.",
-  "mcpName": "io.github.bishop81/csvto",
+  "mcpName": "io.github.Bishop81/csvto-mcp",
   "type": "module",
   "bin": {
     "csvto-mcp": "dist/index.js"

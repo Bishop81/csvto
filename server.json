@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.bishop81/csvto",
+  "name": "io.github.Bishop81/csvto-mcp",
   "description": "Local CSV, JSON and Excel conversion. Files are never uploaded and never enter the context.",
   "repository": {
     "url": "https://github.com/Bishop81/csvto",
     "source": "github"
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://csvtosite.com",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "csvto-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       }
