@@ -1,0 +1,74 @@
+{
+  "name": "@csvto/core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./parse": {
+      "types": "./dist/parse/csv.d.ts",
+      "default": "./dist/parse/csv.js"
+    },
+    "./json": {
+      "types": "./dist/emit/json.d.ts",
+      "default": "./dist/emit/json.js"
+    },
+    "./xlsx": {
+      "types": "./dist/emit/xlsx.d.ts",
+      "default": "./dist/emit/xlsx.js"
+    },
+    "./conversions": {
+      "types": "./dist/conversions.d.ts",
+      "default": "./dist/conversions.js"
+    },
+    "./pdf": {
+      "types": "./dist/emit/pdf.d.ts",
+      "default": "./dist/emit/pdf.js"
+    },
+    "./csv-emit": {
+      "types": "./dist/emit/csv.d.ts",
+      "default": "./dist/emit/csv.js"
+    },
+    "./xml": {
+      "types": "./dist/emit/xml.d.ts",
+      "default": "./dist/emit/xml.js"
+    },
+    "./sql": {
+      "types": "./dist/emit/sql.d.ts",
+      "default": "./dist/emit/sql.js"
+    },
+    "./markdown": {
+      "types": "./dist/emit/markdown.d.ts",
+      "default": "./dist/emit/markdown.js"
+    },
+    "./json-parse": {
+      "types": "./dist/parse/json.d.ts",
+      "default": "./dist/parse/json.js"
+    },
+    "./xlsx-parse": {
+      "types": "./dist/parse/xlsx.d.ts",
+      "default": "./dist/parse/xlsx.js"
+    },
+    "./view": {
+      "types": "./dist/view.d.ts",
+      "default": "./dist/view.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.3.15"
+  }
+}
